@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HealthBridge.HL7.AspNetCore/HealthBridge.HL7.AspNetCore.csproj" />
+    <Project Path="src/HealthBridge.HL7.Core/HealthBridge.HL7.Core.csproj" />
+    <Project Path="src/HealthBridge.HL7.FHIR/HealthBridge.HL7.FHIR.csproj" />
+    <Project Path="src/HealthBridge.HL7.Networking/HealthBridge.HL7.Networking.csproj" />
+    <Project Path="src/HealthBridge.HL7.Parser/HealthBridge.HL7.Parser.csproj" />
+    <Project Path="src/HealthBridge.HL7.Validation/HealthBridge.HL7.Validation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HealthBridge.HL7.Tests/HealthBridge.HL7.Tests.csproj" />
+  </Folder>
+</Solution>
